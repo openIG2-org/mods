@@ -1,0 +1,12 @@
+id = "remaster-look"
+version = "0.1.2"
+name = "openIG2 Remaster: look"
+author = "openIG2"
+description = "Smoother edges, soft shadows, glow, ships that shadow and light one another in battle, and a richer starmap: more stars, detailed nebulae, star rays, night sides and fleet trails. Changes only what you see."
+requires = ">=0.7.418"
+license = "CC0-1.0"
+kind = "visual"
+size = 371609
+sha256 = "3f7d79e469432604b09fbbcc548100fac171adbc1918eaa824c5d739aaf9ef8e"
+download = "https://github.com/openIG2-org/mods/releases/download/remaster-look-v0.1.2/remaster-look-0.1.2.zip"
+picture = "https://github.com/openIG2-org/mods/releases/download/remaster-look-v0.1.2/picture.png"
